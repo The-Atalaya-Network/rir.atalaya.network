@@ -2,7 +2,7 @@
 
 # Rhino.Inside® Revit
 
-> Atalaya fork — part of **[The Atalaya Network](https://github.com/The-Atalaya-Network)** — [org map & project catalog](https://github.com/The-Atalaya-Network/atalaya.network#organization-map)
+> Atalaya fork — part of **[The Atalaya Network](https://github.com/The-Atalaya-Network)** — [org map & project catalog](https://github.com/The-Atalaya-Network)
 
 ![Build status](https://github.com/mcneel/rhino.inside-revit/actions/workflows/main.yml/badge.svg)
 
